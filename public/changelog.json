@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.4.0",
+    "date": "2026-11-28",
+    "notes": "New icons across the window.\n- Every button uses Apple's own symbols, a little smaller and in a softer grey along the tab row\n- Copy a page's link from the start of the address bar; the lock moves to the end, after the bookmark\n- The menu opens from a down arrow\n- The glass shows a little more of your wallpaper\n- Private windows are easier to read"
+  },
+  {
     "version": "0.3.1",
     "date": "2026-11-21",
     "notes": "Small glass opacity tweak.\n- The toolbar lets a little more of your wallpaper through"

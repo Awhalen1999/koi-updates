@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.4.2",
+    "date": "2026-12-03",
+    "notes": "A fix for folders.\n- A folder's colour now fills in around the tab you're on"
+  },
+  {
     "version": "0.4.1",
     "date": "2026-12-02",
     "notes": "Koi now runs on Firefox 161.\n- The latest Firefox engine, with its security and web fixes\n- Mozilla can no longer change Koi's features remotely, so Koi only changes when you update it"

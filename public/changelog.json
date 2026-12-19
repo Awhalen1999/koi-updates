@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.5.0",
+    "date": "2026-12-19",
+    "notes": "Koi now runs on Firefox 162.\n- The latest Firefox engine, with its security and web fixes\n- Settings, Add-ons and Firefox's other pages have its new, rounder look, in your Mac's accent colour\n- PDFs open in the refreshed viewer"
+  },
+  {
     "version": "0.4.2",
     "date": "2026-12-03",
     "notes": "A fix for folders.\n- A folder's colour now fills in around the tab you're on"

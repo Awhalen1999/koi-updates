@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.5.1",
+    "date": "2026-12-20",
+    "notes": "Koi now has profiles, to keep things like work and personal browsing apart.\n- Make one from the menu, and switch between them from the tab row\n- Each profile keeps its own tabs, bookmarks and passwords"
+  },
+  {
     "version": "0.5.0",
     "date": "2026-12-19",
     "notes": "Koi now runs on Firefox 162.\n- The latest Firefox engine, with its security and web fixes\n- Settings, Add-ons and Firefox's other pages have its new, rounder look, in your Mac's accent colour\n- PDFs open in the refreshed viewer"

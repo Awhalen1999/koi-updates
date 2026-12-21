@@ -2,7 +2,8 @@
   {
     "version": "0.5.2",
     "date": "2026-12-20",
-    "notes": "Koi now has split view.\n- Two tabs side by side in one window\n- Resize either side, and they move together as one tab"
+    "notes": "Koi now has split view.\n- Two tabs side by side in one window\n- Resize either side, and they move together as one tab",
+    "picture": "pictures/0.5.2.png"
   },
   {
     "version": "0.5.1",

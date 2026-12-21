@@ -11,4 +11,6 @@ in Koi's repo writes it as `dist/update.xml`; it goes here once the release
 is published.
 
 `changelog.json` is every release's notes, newest first, which
-[koi.surf/changelog](https://koi.surf/changelog) reads; `_headers` lets it.
+[koi.surf/changelog](https://koi.surf/changelog) reads; `_headers` lets it. A release's `picture` is one screenshot of its main
+feature, in `pictures/`, for the changelog and for the card Koi shows when it
+updates.

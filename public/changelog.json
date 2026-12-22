@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.5.3",
+    "date": "2026-12-21",
+    "notes": "Updates now come with a preview.\n- A card on your new tab lets you know when an update is ready\n- It shows what's new before you restart",
+    "picture": "pictures/0.5.3.png"
+  },
+  {
     "version": "0.5.2",
     "date": "2026-12-20",
     "notes": "Koi now has split view.\n- Two tabs side by side in one window\n- Resize either side, and they move together as one tab",

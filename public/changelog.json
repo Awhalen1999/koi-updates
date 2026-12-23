@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.5.4",
+    "date": "2026-12-23",
+    "notes": "Board redesign.\n- Redesigned the board, and you can now search your tabs\n- The \"what's new\" card now goes away when you quit Koi",
+    "picture": "pictures/0.5.4.png"
+  },
+  {
     "version": "0.5.3",
     "date": "2026-12-21",
     "notes": "Updates now come with a preview.\n- A card on your new tab lets you know when an update is ready\n- It shows what's new before you restart",

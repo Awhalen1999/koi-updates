@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.6.0",
+    "date": "2026-12-23",
+    "notes": "Settings redesigned.\n- Settings are now in their own window\n- Added window colors",
+    "picture": "pictures/0.6.0.png"
+  },
+  {
     "version": "0.5.4",
     "date": "2026-12-23",
     "notes": "Board redesign.\n- Redesigned the board, and you can now search your tabs\n- The \"what's new\" card now goes away when you quit Koi",

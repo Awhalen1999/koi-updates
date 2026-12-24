@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.2",
+    "date": "2026-12-24",
+    "notes": "Mozilla leftovers removed.\n- Removed Firefox's promos, artwork and starter bookmarks\n- Feedback now goes to Koi's GitHub page"
+  },
+  {
     "version": "0.6.1",
     "date": "2026-12-24",
     "notes": "Softer window colors.\n- Toned down all seven colors\n- Made the tab row lighter"

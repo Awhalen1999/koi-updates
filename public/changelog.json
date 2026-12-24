@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.1",
+    "date": "2026-12-24",
+    "notes": "Softer window colors.\n- Toned down all seven colors\n- Made the tab row lighter"
+  },
+  {
     "version": "0.6.0",
     "date": "2026-12-23",
     "notes": "Settings redesigned.\n- Settings are now in their own window\n- Added window colors",

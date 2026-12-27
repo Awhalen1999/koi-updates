@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.7.1",
+    "date": "2026-12-27",
+    "notes": "Fixes for video and extensions.\n- Fixed protected video not playing\n- Fixed extensions not updating"
+  },
+  {
     "version": "0.7.0",
     "date": "2026-12-27",
     "notes": "First-launch setup.\n- Added a setup for when you first open Koi\n- It imports your bookmarks and history from Safari, Chrome and Firefox",

@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.7.2",
+    "date": "2026-12-27",
+    "notes": "Profile import.\n- Added importing from another browser to New Profile and Edit Profile\n- Added New Profile to the menu\n- Added an opening film to the first-launch setup",
+    "picture": "pictures/0.7.2.png"
+  },
+  {
     "version": "0.7.1",
     "date": "2026-12-27",
     "notes": "Fixes for video and extensions.\n- Fixed protected video not playing\n- Fixed extensions not updating"

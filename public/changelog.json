@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.8.0",
+    "date": "2026-12-28",
+    "notes": "Agent improvements.\n- Agents now ask before they click or type on a site\n- The Agent folder now tells you when an agent needs you to sign in",
+    "picture": "pictures/0.8.0.png"
+  },
+  {
     "version": "0.7.2",
     "date": "2026-12-27",
     "notes": "Profile import.\n- Added importing from another browser to New Profile and Edit Profile\n- Added New Profile to the menu\n- Added an opening film to the first-launch setup",

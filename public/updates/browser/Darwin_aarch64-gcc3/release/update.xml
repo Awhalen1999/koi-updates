@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="0.7.2" appVersion="0.7.2" platformVersion="162.0.1" buildID="20261227230224">
-    <patch type="complete" URL="https://github.com/Awhalen1999/koi/releases/download/v0.7.2/koi.mar" hashFunction="sha512" hashValue="c326a627a370a224a965a817ebe5ad767b24179ac67a225585528a42e707893676588a6bb44aa0f0b2955d0c215a494c867333c56355bec86c5a21190ae404d3" size="79657304"/>
+  <update type="minor" displayVersion="0.8.0" appVersion="0.8.0" platformVersion="162.0.1" buildID="20261228211647">
+    <patch type="complete" URL="https://github.com/Awhalen1999/koi/releases/download/v0.8.0/koi.mar" hashFunction="sha512" hashValue="16cd45730748ffad68d0c0aba539c65ae1fe253276fb8684211bc991de12ee232dd2dc44f83dc9a40782314cdb270e191c568c764aabe318b2915ba5f6e1d5eb" size="79668388"/>
   </update>
 </updates>

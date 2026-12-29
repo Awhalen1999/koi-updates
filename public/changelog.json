@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.8.1",
+    "date": "2026-12-29",
+    "notes": "Tab renaming.\n- Added renaming for tabs\n- A name stays until you close the tab, even when the page changes",
+    "picture": "pictures/0.8.1.png"
+  },
+  {
     "version": "0.8.0",
     "date": "2026-12-28",
     "notes": "Agent improvements.\n- Agents now ask before they click or type on a site\n- The Agent folder now tells you when an agent needs you to sign in",

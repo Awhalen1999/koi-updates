@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.8.2",
+    "date": "2026-12-29",
+    "notes": "Opening film fix.\n- The opening film now plays properly on first launch"
+  },
+  {
     "version": "0.8.1",
     "date": "2026-12-29",
     "notes": "Tab renaming.\n- Added renaming for tabs\n- A name stays until you close the tab, even when the page changes",
